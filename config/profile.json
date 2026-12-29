@@ -1,0 +1,47 @@
+{
+  "profile": {
+    "title": "AI 应用开发 / 产品研发工程师",
+    "experience_years": 0.5,
+    "summary": "半年工作经验，主要写 skill；有 AI 应用开发经验；使用 RPA 搭建自动化工作流；熟悉 dsh、Trae、WorkBuddy、LoopForge、Dify、MiniSkyDive 等工具的开发与使用；上一段岗位为产品研发工程师，做过数据采集与数据比对。"
+  },
+  "location": {
+    "must_include": ["杭州"],
+    "priority_districts": ["上城", "下沙", "钱塘"],
+    "other_districts": ["西湖", "拱墅", "滨江", "萧山", "余杭", "临平", "之江", "未来科技城", "良渚", "下城", "江干"]
+  },
+  "keywords": {
+    "ai": [
+      "AI", "大模型", "LLM", "Agent", "智能体", "AIGC", "生成式", "Prompt", "提示词",
+      "RPA", "自动化工作流", "Dify", "模型应用", "机器学习", "深度学习", "多模态", "RAG", "工作流"
+    ],
+    "skills": [
+      "skill", "RPA", "自动化", "工作流", "Dify", "Trae", "WorkBuddy", "LoopForge",
+      "MiniSkyDive", "Coze", "LangChain", "Python", "数据采集", "数据比对", "爬虫", "产品研发"
+    ],
+    "exclude_in_title": [
+      "实习", "校招", "应届", "销售", "客服", "主播", "直播", "外贸", "导购", "收银",
+      "司机", "保安", "保洁", "电话营销", "地推", "BD"
+    ]
+  },
+  "experience": {
+    "good": ["不限", "经验不限", "1年以下", "一年以内", "1年以上", "一年以上", "1-3年", "一至三年", "两年以内"],
+    "bad": ["三年以上", "五年以上", "十年以上", "资深", "专家", "总监", "负责人"]
+  },
+  "scoring": {
+    "title_ai_hit": 3,
+    "title_ai_cap": 9,
+    "desc_ai_hit": 1,
+    "desc_ai_cap": 3,
+    "skill_hit": 2,
+    "skill_cap": 10,
+    "priority_district": 5,
+    "other_district": 2,
+    "experience_good": 4,
+    "experience_bad": -6,
+    "min_score": 3
+  },
+  "report": {
+    "top_n": 20,
+    "readme_top_n": 10
+  }
+}

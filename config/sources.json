@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "id": "tencent",
+      "name": "腾讯社招（官网公开接口）",
+      "type": "tencent_api",
+      "enabled": true,
+      "endpoint": "https://careers.tencent.com/tencentcareer/api/post/Query",
+      "keywords": [
+        "AI", "大模型", "Agent", "智能体", "AIGC", "RPA", "自动化", "AI应用", "Prompt", "Dify", "数据采集"
+      ],
+      "page_size": 100,
+      "max_pages": 8
+    }
+  ]
+}
